@@ -12,9 +12,9 @@ public class WeatherService {
 
     public String getWelcomeSentence() {
         int temperature = api.getTemperature();
-        if (temperature < 0) return "Hello, it's freezing";
-        else if (temperature  < 20) return "Hello, it's okay";
-        else return "Hello, it's hot";
+        if (temperature < 0) return "It's freezing outside";
+        else if (temperature  < 20) return "It's fine outside";
+        else return "It's hot outside";
     }
 
 }
